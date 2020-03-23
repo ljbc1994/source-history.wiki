@@ -10,11 +10,5 @@ A prime example of this is the mistransliteration of the word "almah" (Young Wom
 
 To make it easier navigating this obfuscated landscape, what if we could somehow visualise the "links" of sources that refer to an ancient historical figure. Not only this, we could also record the various manuscripts that have been collated that serve as the text for a "book", detailing the language, year the manuscript was written and it's approximate reliability. By doing this, academics and anyone interested could easily trace how we know about an individual or event and how _reliable_ (pipe dream) that information is. Obviously, the authorship of many manuscripts would be unknown as it'd be monks or scribes that would have copied it.
 
-Initially, we would limit the figures to those where we have scant primary/secondary sources to prove that the concept works (i.e. Herodotus or Socrates). With this, we can add secondary layers which visualise translations of the manuscripts. Then another layer where we can add books that have depended on these translations in order to provide a perspective on that figure/event. 
+Initially, we would limit the figures to those where we have scant primary/secondary sources to prove that the concept works (i.e. Herodotus or Socrates). With this, we can add secondary layers which visualise translations of the manuscripts. Then another layer where we can add books that have depended on these translations in order to provide a perspective on that figure/event.
 
-
-
- 
-
-
-...
